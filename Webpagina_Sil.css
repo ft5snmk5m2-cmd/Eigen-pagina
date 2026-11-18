@@ -3,6 +3,7 @@ Body{
 	color:#000000;
 	background-color:#FF6E00;
 	line-height: 1.5;
+	box-sizing:border-box;
 
 	.favorieten{
 		display: flex;
@@ -22,4 +23,18 @@ Body{
         	height: auto;
 		align: center;	
 }
+
+.kaartenrij{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 1rem;
+	align-items: stretch;
+}
+
+.kaart{
+	flex: 1 1 250px;
+	border: 1px solid #d0d0d0;
+	border-radius: 6px;
+	padding: 1rem;
 }
