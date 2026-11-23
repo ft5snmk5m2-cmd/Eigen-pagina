@@ -91,6 +91,12 @@
 			const kaart = document.querySelector('.kaart');
 			kaart.classList.add('uitgelicht');
 			kaart.setAttribute("hidden", "true");
+
+			knop.addEventListener('click', function() {
+				console.log("Er is geklikt");
+			document.querySelector('#lijst')..addEventListener('click', function(event) {
+				console.log("Je klikte op:", event.target.textContent);
+			});
 		</script>
 	</body>
 </html>
