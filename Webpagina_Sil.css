@@ -58,7 +58,7 @@ Body{
 		gap: 1rem;
 	}
 	{
-	.alert("Je hebt op de knop geklikt!");
+	kaart.classlist.toggle ("Je hebt op de knop geklikt!");
 	}
 }
 
